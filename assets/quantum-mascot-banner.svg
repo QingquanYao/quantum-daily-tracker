@@ -1,0 +1,69 @@
+<svg width="1600" height="520" viewBox="0 0 1600 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <filter id="blur" x="0" y="0" width="1600" height="520" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="520" rx="32" fill="url(#bg)"/>
+  <circle cx="1320" cy="90" r="120" fill="#22D3EE" fill-opacity="0.18" filter="url(#blur)"/>
+  <circle cx="250" cy="430" r="150" fill="#A78BFA" fill-opacity="0.18" filter="url(#blur)"/>
+
+  <g opacity="0.22" stroke="#E2E8F0" stroke-width="3">
+    <ellipse cx="290" cy="130" rx="70" ry="24"/>
+    <ellipse cx="290" cy="130" rx="70" ry="24" transform="rotate(60 290 130)"/>
+    <ellipse cx="290" cy="130" rx="70" ry="24" transform="rotate(120 290 130)"/>
+    <circle cx="290" cy="130" r="8" fill="#E2E8F0"/>
+  </g>
+
+  <g transform="translate(120 120)">
+    <rect x="0" y="110" width="260" height="210" rx="36" fill="#EEF2FF"/>
+    <rect x="35" y="0" width="190" height="150" rx="80" fill="#F8FAFC"/>
+    <circle cx="95" cy="72" r="18" fill="#0F172A"/>
+    <circle cx="165" cy="72" r="18" fill="#0F172A"/>
+    <circle cx="95" cy="67" r="5" fill="#ffffff"/>
+    <circle cx="165" cy="67" r="5" fill="#ffffff"/>
+    <path d="M100 112C113 126 147 126 160 112" stroke="#0F172A" stroke-width="8" stroke-linecap="round"/>
+    <rect x="63" y="180" width="134" height="92" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+    <line x1="85" y1="206" x2="175" y2="206" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+    <line x1="85" y1="228" x2="175" y2="228" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+    <line x1="85" y1="250" x2="150" y2="250" stroke="#94A3B8" stroke-width="6" stroke-linecap="round"/>
+    <rect x="20" y="215" width="42" height="16" rx="8" fill="#A78BFA"/>
+    <rect x="198" y="215" width="42" height="16" rx="8" fill="#22D3EE"/>
+    <line x1="60" y1="40" x2="24" y2="12" stroke="#E2E8F0" stroke-width="8" stroke-linecap="round"/>
+    <line x1="198" y1="40" x2="234" y2="12" stroke="#E2E8F0" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="18" cy="8" r="16" fill="#F8FAFC"/>
+    <circle cx="240" cy="8" r="16" fill="#F8FAFC"/>
+  </g>
+
+  <g transform="translate(470 92)">
+    <text x="0" y="90" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="800">quantum-daily-tracker</text>
+    <text x="0" y="150" fill="#BFDBFE" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">每天自动追踪量子论文，生成中文笔记、日报和 Dashboard</text>
+
+    <g transform="translate(0 210)">
+      <rect width="240" height="84" rx="22" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.2"/>
+      <text x="28" y="36" fill="#E0F2FE" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">📡 RSS / Journal</text>
+      <text x="28" y="62" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="18">抓取最新论文</text>
+    </g>
+
+    <g transform="translate(270 210)">
+      <rect width="240" height="84" rx="22" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.2"/>
+      <text x="28" y="36" fill="#EDE9FE" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">🧠 AI Notes</text>
+      <text x="28" y="62" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="18">筛选并写中文笔记</text>
+    </g>
+
+    <g transform="translate(540 210)">
+      <rect width="240" height="84" rx="22" fill="url(#card)" stroke="#FFFFFF" stroke-opacity="0.2"/>
+      <text x="28" y="36" fill="#DCFCE7" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">📊 Dashboard</text>
+      <text x="28" y="62" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="18">沉淀每日趋势</text>
+    </g>
+  </g>
+</svg>
